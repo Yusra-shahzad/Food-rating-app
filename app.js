@@ -41,6 +41,6 @@ function showRating() {
         message.innerText = "😔 Needs Improvement!";
     }
     else {
-        message.innerText = "⚠️ Please enter a rating between 1 and 5.";
+        message.innerText = "⚠️ Please enter a rating between 1 till 5.";
     }
 }
