@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Rating App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🍽️ Food Rating App</h1>
+        <p class="subtitle">Rate your favorite food and get instant feedback!</p>
+
+        <div class="card">
+
+            <input
+                type="text"
+                id="foodInput"
+                placeholder="Enter Food Name (Burger, Pizza, Biryani...)"
+            >
+
+            <input
+                type="number"
+                id="ratingInput"
+                min="1"
+                max="5"
+                placeholder="Rate (1-5)"
+            >
+
+            <button onclick="showRating()">Show Rating</button>
+
+            <div class="result">
+                <img
+                    id="foodImage"
+                    src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600"
+                    alt="Food"
+                >
+
+                <h2 id="foodName">Food Name</h2>
+
+                <div id="stars">⭐⭐⭐⭐⭐</div>
+
+                <p id="message">Your review will appear here.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
